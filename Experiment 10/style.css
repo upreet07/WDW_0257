@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: #ffffff;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 42px;
+    padding: 5px 18px;
+    background: #222222;
+    color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a,
+.nav-actions a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    white-space: nowrap;
+}
+
+#menu-toggle,
+.hamburger {
+    display: none;
+}
+
+.welcome h2 {
+    font-size: 25px;
+    margin: 2px 0 0;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Mobile responsive navbar */
+@media (max-width: 775px) {
+    .navbar {
+        min-height: 42px;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 0 12px;
+    }
+
+    .hamburger {
+        display: block;
+        color: #ffffff;
+        font-size: 23px;
+        cursor: pointer;
+        line-height: 42px;
+        order: 2;
+    }
+
+    .nav-actions {
+        order: 3;
+        gap: 12px;
+        font-size: 11px;
+    }
+
+    .nav-links {
+        display: none;
+        order: 4;
+        width: calc(100% + 24px);
+        margin: 0 -12px;
+        padding: 8px 0 12px;
+        background: #333333;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 6px;
+        text-align: center;
+    }
+
+    /* When checkbox is selected, display the vertical menu */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
