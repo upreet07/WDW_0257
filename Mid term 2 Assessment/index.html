@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Assessment 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hotel Room Booking</h1>
+
+        <form>
+
+            <fieldset>
+                <legend>Guest Details</legend>
+
+                <div class="grid">
+                    <div class="field">
+                        <label for="name">Full Name</label>
+                        <input class="validate" type="text" id="name"
+                            name="name" value="Anita Verma" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email Address</label>
+                        <input class="validate" type="email" id="email"
+                            name="email" value="anita@example.com" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="pin">PIN Code</label>
+                        <input class="validate" type="text" id="pin"
+                            name="pin" value="1100"
+                            pattern="[0-9]{6}" maxlength="6"
+                            inputmode="numeric" required>
+                        <small class="error">PIN code must have 6 digits</small>
+                    </div>
+
+                    <div class="field">
+                        <label for="guests">Number of Guests</label>
+                        <input class="validate" type="number" id="guests"
+                            name="guests" value="9" min="1" max="6" required>
+                        <small class="error">Choose between 1 and 6 guests</small>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Stay Details</legend>
+
+                <div class="grid">
+                    <div class="field">
+                        <label for="checkin">Check-in Date</label>
+                        <input class="validate" type="date" id="checkin"
+                            name="checkin" value="2027-03-10" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="checkout">Check-out Date</label>
+                        <input class="validate" type="date" id="checkout"
+                            name="checkout" value="2027-03-12" required>
+                    </div>
+
+                    <div class="field full">
+                        <label for="room">Room Type</label>
+                        <select id="room" name="room" required>
+                            <option value="">-- Select a room --</option>
+                            <option value="single">Single Room</option>
+                            <option value="double">Double Room</option>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="suite">Suite Room</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="buttons">
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
